@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Super Pipe Quest</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="game-panel" aria-label="Super Pipe Quest game">
+        <canvas id="gameCanvas" width="960" height="540" aria-label="Side scrolling platform game"></canvas>
+
+        <div id="overlay" class="screen-overlay">
+          <h1 id="overlayTitle">Super Pipe Quest</h1>
+          <p id="overlayText">Collect coins, grab powerups, stomp enemies, and reach the flag.</p>
+          <button id="primaryAction" class="primary-action" type="button">Start Game</button>
+        </div>
+
+        <div class="mobile-controls" aria-label="Touch controls">
+          <div class="control-cluster">
+            <button class="control-button" type="button" data-control="left" aria-label="Move left">Left</button>
+            <button class="control-button" type="button" data-control="right" aria-label="Move right">Right</button>
+          </div>
+          <div class="control-cluster">
+            <button class="control-button" type="button" data-control="jump" aria-label="Jump">Jump</button>
+            <button class="control-button" type="button" data-control="fire" aria-label="Fire">Fire</button>
+          </div>
+        </div>
+      </section>
+
+      <aside class="hud-panel" aria-label="Game status and controls">
+        <div class="brand-block">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div>
+            <p class="eyebrow">Lab build</p>
+            <h2>Super Pipe Quest</h2>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div>
+            <span>Score</span>
+            <strong id="scoreValue">0</strong>
+          </div>
+          <div>
+            <span>Coins</span>
+            <strong id="coinValue">0</strong>
+          </div>
+          <div>
+            <span>Lives</span>
+            <strong id="lifeValue">3</strong>
+          </div>
+          <div>
+            <span>Power</span>
+            <strong id="powerValue">Small</strong>
+          </div>
+        </div>
+
+        <div class="action-row">
+          <button id="soundButton" class="tool-button" type="button">Sound On</button>
+          <button id="pauseButton" class="tool-button" type="button">Pause</button>
+          <button id="restartButton" class="tool-button" type="button">Restart</button>
+        </div>
+
+        <div class="lab-notes" aria-label="Keyboard controls">
+          <p><strong>Controls</strong></p>
+          <p>Arrow keys or A/D move. Space or W jumps. F shoots after the flower powerup. Shift runs.</p>
+        </div>
+      </aside>
+    </main>
+
+    <script src="game.js" defer></script>
+  </body>
+</html>
