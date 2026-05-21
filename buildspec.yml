@@ -33,6 +33,7 @@ phases:
   post_build:
     commands:
       - echo Build completed on `date`
+      - docker image inspect $REPOSITORY_URI:$IMAGE_TAG > /dev/null
       - echo Pushing Docker images to ECR...
       - docker push $REPOSITORY_URI:$IMAGE_TAG
       - docker push $REPOSITORY_URI:latest
